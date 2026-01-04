@@ -1,8 +1,8 @@
 # Land Dispute Case Studies
 ## Cambodian Land Law
 
-### Case 1: [Case Name]
+### Case 1: [thief]
 - **Issue:** Land ownership dispute
-- **Parties:** [Names]
-- **Court Decision:** [Summary]
+- **Parties:** [A]
+- **Court Decision:** [.....]
 - **Legal Principles:** [Key laws applied]
